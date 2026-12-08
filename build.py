@@ -113,17 +113,23 @@ def render_dated_list(items):
 def render_publications(groups):
     out = []
     for g in groups:
-        out.append(Paragraph(g["heading"], S["sub"]))
-        out.append(bullets(g["items"], S["pub"]))
+        entries = [bullets([i], S["pub"]) for i in g["items"]]
+        # keep each sub-heading with its first entry
+        out.append(KeepTogether([Paragraph(g["heading"], S["sub"]), entries[0]]))
+        out += entries[1:]
         out.append(Spacer(1, 2))
     return out
+
+
+NOTE = ParagraphStyle("note", fontName="Helvetica-Oblique", fontSize=7.5, leading=9, textColor=GREY)
 
 
 RENDERERS = {
     "experience": lambda s: render_experience(s["items"]),
     "skills": lambda s: render_skills(s["items"]),
     "dated_list": lambda s: render_dated_list(s["items"]),
-    "publications": lambda s: render_publications(s["groups"]),
+    "publications": lambda s: render_publications(s["groups"])
+                              + ([Paragraph(s["note"], NOTE)] if s.get("note") else []),
     "bullets": lambda s: [bullets(s["items"])],
     "text": lambda s: [Paragraph(s["text"], S["body"])],
 }

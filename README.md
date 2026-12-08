@@ -11,7 +11,7 @@ applications/_template/       starter folder for a new application
 applications/<company>-<role>/
     job_description.md        the posting + tailoring notes + status
     resume.yaml               tailored copy of the master
-    resume.pdf                built PDF
+    *.pdf                     built PDF (name set by output_name)
 build.py                      YAML -> PDF renderer (ReportLab)
 ```
 

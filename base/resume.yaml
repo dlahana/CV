@@ -72,16 +72,15 @@ sections:
 
   - title: Publications
     type: publications
+    note: "* Equal contribution"
     groups:
       - heading: Published
         items:
+          - "<b>Tuning Photochemical Reactivity through Wavelength-Dependent Excited-State Dynamics</b>, D. Mishra*, A. C. LaForge*, J. P. F. Nunes*, <b>Dean Lahana</b>*, N. H. List, D. Hait, A. S. P. Paz, S. Bhattacharyya, K. Borne, E. G. Champenois, X. Cheng, R. Forbes, M. C. Hoffmann, E. Kukk, M.-F. Lin, S. Pathak, X. Shen, A. S. Venkatachalam, M. Ware, J. Yang, D. Rolles, M. Centurion, T. J. A. Wolf, T. J. Martínez, N. Berrah, <i>J. Am. Chem. Soc.</i> (2026), <a href=\"https://doi.org/10.1021/jacs.6c12074\" color=\"#2A6EBB\">doi:10.1021/jacs.6c12074</a>"
           - "<b>Prediction of photodynamics of 200 nm excited cyclobutanone with linear response electronic structure and ab initio multiple spawning</b>, D. Hait*, <b>Dean Lahana</b>*, O. J. Fajen*, A. S. P. Paz, P. A. Unzueta, B. Rana, L. Lu, Y. Wang, E. F. Kjønstad, H. Koch, T. J. Martínez, <i>J. Chem. Phys.</i> 160, 244101 (2024)"
           - "<b>Exploring Excited States in Virtual Reality with Ab Initio Interactive Molecular Dynamics</b>, Y. Wang, S. Seritan, <b>Dean Lahana</b>, J. E. Ford, A. Valentini, E. G. Hohenstein, T. J. Martínez, <i>J. Chem. Theory Comput.</i> 18 (6), 3308–3317 (2022)"
           - "<b>The Non-Adiabatic Nanoreactor: Towards the Automated Discovery of Photochemistry</b>, E. Pieri, <b>Dean Lahana</b>, A. M. Chang, C. R. Aldaz, K. C. Thompson, T. J. Martínez, <i>Chem. Sci.</i> 12, 7294 (2021) (Featured on Cover)"
           - "<b>Performance of Coupled-Cluster Singles and Doubles on Modern Stream Processing Architectures</b>, B. S. Fales, E. R. Curtis, K. G. Johnson, <b>Dean Lahana</b>, S. Seritan, Y. Wang, H. Weir, T. J. Martínez, E. G. Hohenstein, <i>J. Chem. Theory Comput.</i> 16, 4021–4028 (2020)"
-      - heading: Submitted
-        items:
-          - "<b>Tuning photochemical reactivity through wavelength-dependent excited-state dynamics</b>, D. Mishra*, A. LaForge*, J. P. F. Nunes*, <b>Dean Lahana</b>*, N. H. List, D. Hait, A. S. P. Paz, S. Bhattacharyya, K. Borne, E. Champenois, X. Cheng, R. Forbes, M. Hoffmann, E. Kukk, M. Lin, S. Pathak, X. Shen, A. Venkatachalam, M. Ware, J. Yang, D. Rolles, M. Centurion, T. J. A. Wolf, T. Martínez, N. Berrah, Submitted"
       - heading: In Preparation
         items:
           - "<b>Informative Priors in Gradient-Enhanced Gaussian Process Regression in Molecular Geometry Optimization</b>, L. Weiler, M. Stöhr, <b>Dean Lahana</b>, T. J. Martínez, In preparation"
