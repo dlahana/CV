@@ -16,14 +16,18 @@ What they weigh most (scorecard and green flags), and where the resume answers i
 | Reaction mechanisms, selectivity, energetics | JACS 2026 (wavelength-dependent product selectivity, co-first author); nitroaromatic mechanisms at RWTH |
 | DFT / ab initio / semi-empirical; ORCA, Q-Chem | TD-DFT, multireference, CCSD, xTB; ORCA, Q-Chem, TeraChem |
 | Molecular dynamics | Non-adiabatic MD (AIMS, SHARC) |
-| Python workflows, large datasets, quality control | Python pipelines; CUDA CCSD; 100+ node HPC cluster |
+| Python workflows, large datasets, quality control | Monarch end-to-end video/data pipeline (cloud decoding, CV extraction); Android app with upload validation (1000% throughput); Python pipelines; CUDA CCSD; 100+ node HPC cluster |
+| High-throughput screening of molecules / properties | Monarch photostability screening of active ingredients; OR binding scores; HTS agricultural assays |
+| Experience after the PhD (2-3 yrs) | RWTH postdoc + Monarch Labs lead role |
 | Predictive models benchmarked against experiment | GPR surrogates for geometry optimization; simulations validated against UED / X-ray experiments |
 | Automated reaction-network exploration (green flag) | Non-adiabatic nanoreactor (Chem. Sci. 2021, cover) |
-| Packaging tools for AI agents | Agentic software development line in skills |
+| Packaging tools for AI agents | Agentic software development line in skills; production Android app and cloud pipeline |
+| Formulation / process-adjacent chemistry (green flag) | Fixative binding modeling; formulation screening for efficacy, phytotoxicity, photostability |
 | First/second-author publications | Equal-contribution markers plus footnote; JACS listed first |
 
 Gaps to address in a cover letter or interview, not on the resume: ground-state transition-state
 searches, MLIPs / equivariant networks, process chemistry and scale-up, Gaussian/VASP/CP2K.
+Monarch formulation work partly covers the process-chemistry gap and is worth raising in interviews.
 
 ## Job description (full text)
 

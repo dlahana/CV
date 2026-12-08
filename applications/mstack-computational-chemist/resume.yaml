@@ -1,5 +1,4 @@
 # Tailored for MStack, Computational Chemist. See job_description.md for the mapping.
-# TODO: add the Monarch Labs entry at the top of Research Experience.
 name: Dean Lahana
 contact:
 - text: 347-468-6032
@@ -10,11 +9,21 @@ contact:
 - text: Google Scholar
   url: https://scholar.google.com/citations?hl=en&user=KM1zUnIAAAAJ
 output_name: DeanLahana_Resume_MStack.pdf
-summary: Computational chemist (Ph.D., Stanford, 2025) focused on reaction mechanisms and excited-state dynamics using <i>ab initio</i>, DFT, and semi-empirical electronic structure with molecular dynamics. Experienced in building Python and GPU-accelerated workflows, machine-learned surrogate models, and working closely with experimental groups to test computational predictions against measurement.
+summary: Computational chemist (Ph.D., Stanford, 2025), currently Lead Computational Chemist at Monarch Labs, focused on reaction mechanisms, molecular properties, and excited-state dynamics using <i>ab initio</i>, DFT, and semi-empirical electronic structure with molecular dynamics. Experienced in building end-to-end data pipelines, Python and GPU-accelerated workflows, and machine-learned surrogate models, and in working closely with experimental groups to test computational predictions against measurement.
 sections:
-- title: Research Experience
+- title: Experience
   type: experience
   items:
+  - org: Monarch Labs
+    location: ''
+    role: Lead Computational Chemist
+    dates: September 2026 – Present
+    bullets:
+    - Applied computational chemistry to screen active ingredients for photostability and to model the binding of active compounds within agriculturally relevant fixatives.
+    - Applied molecular modeling to score interactions of small molecules with insect olfactory receptors (ORs).
+    - Built an end-to-end data pipeline from video recording, metadata handling, and cloud video decoding through computer-vision data extraction and downstream analysis, relating test chemicals to insect behavior.
+    - Built an Android app to record, validate, and upload assay video data, increasing assay throughput by 1000%.
+    - Developing high-throughput agricultural assays to screen compounds and formulations for efficacy, phytotoxicity, and photostability.
   - org: RWTH Aachen University, Christoph Bannwarth Lab
     location: Aachen, Germany
     role: Advanced Research Opportunities Postdoctoral Fellow
@@ -59,7 +68,7 @@ sections:
   - label: Developer Tools & Infrastructure
     value: Linux/Unix systems, HPC cluster administration & SLURM scheduling, Git
   - label: AI & Software Development
-    value: LLM-assisted workflows, Agentic software development (Claude Code, Antigravity)
+    value: LLM-assisted workflows, Agentic software development (Claude Code, Antigravity), Computer vision, Cloud data pipelines, Android app development
 - title: Publications
   type: publications
   note: '* Equal contribution'

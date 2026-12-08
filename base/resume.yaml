@@ -15,9 +15,19 @@ contact:
 summary: null
 
 sections:
-  - title: Research Experience
+  - title: Experience
     type: experience
     items:
+      - org: Monarch Labs
+        location: ""
+        role: Lead Computational Chemist
+        dates: September 2026 – Present
+        bullets:
+          - Applied molecular modeling to score interactions of small molecules with insect olfactory receptors (ORs).
+          - Applied computational chemistry to screen active ingredients for photostability and to model the binding of active compounds within agriculturally relevant fixatives.
+          - Built an end-to-end video processing pipeline spanning video recording, metadata handling, cloud video decoding and data extraction, and downstream analysis, using computer vision to extract relationships between test chemicals and insect behavior.
+          - Built an Android app to record, validate, and upload assay video data, increasing assay throughput by 1000%.
+          - Developing high-throughput agricultural assays to screen compounds and formulations for efficacy, phytotoxicity, and photostability.
       - org: RWTH Aachen University, Christoph Bannwarth Lab
         location: Aachen, Germany
         role: Advanced Research Opportunities Postdoctoral Fellow
@@ -60,7 +70,7 @@ sections:
       - label: Developer Tools & Infrastructure
         value: Linux/Unix systems, HPC cluster administration & SLURM scheduling, Git
       - label: AI & Software Development
-        value: LLM-assisted workflows, Agentic software development (Claude Code, Antigravity)
+        value: LLM-assisted workflows, Agentic software development (Claude Code, Antigravity), Computer vision, Cloud data pipelines, Android app development
 
   - title: Fellowships and Awards
     type: dated_list
