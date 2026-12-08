@@ -19,7 +19,7 @@ sections:
     type: experience
     items:
       - org: Monarch Labs
-        location: ""
+        location: Emeryville, CA
         role: Lead Computational Chemist
         dates: September 2026 – Present
         bullets:
