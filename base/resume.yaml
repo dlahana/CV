@@ -1,0 +1,113 @@
+# Master resume: the full, untailored source of truth.
+# Copy this into applications/<company>-<role>/resume.yaml and trim/reword for each job.
+
+name: Dean Lahana
+contact:
+  - text: 347-468-6032
+  - text: deanlahana@gmail.com
+    url: mailto:deanlahana@gmail.com
+  - text: LinkedIn
+    url: https://www.linkedin.com/in/deanlahana
+  - text: Google Scholar
+    url: https://scholar.google.com/citations?hl=en&user=KM1zUnIAAAAJ
+
+# Optional: a 2-3 line summary at the top, used mainly in tailored versions.
+summary: null
+
+sections:
+  - title: Research Experience
+    type: experience
+    items:
+      - org: RWTH Aachen University, Christoph Bannwarth Lab
+        location: Aachen, Germany
+        role: Advanced Research Opportunities Postdoctoral Fellow
+        dates: August 2025 – March 2026
+        bullets:
+          - Applied efficient <i>ab initio</i> and semi-empirical electronic structure methods alongside quasi-static rate theories to model and analyze the excited-state photochemistry of complex nitroaromatic systems.
+          - Coordinated a binational theoretical-experimental collaboration using ultrafast X-ray absorption spectroscopy with <i>ab initio</i> electronic structure and dynamics.
+      - org: Stanford University, Todd Martínez Lab
+        location: Stanford, CA
+        role: Graduate Student & Research Assistant
+        dates: June 2019 – June 2025
+        bullets:
+          - Developed and implemented algorithms for constrained and unconstrained molecular geometry optimization using conventional second-order and GPR-based surrogates.
+          - Applied time-dependent density functional theory (TD-DFT) and multireference wavefunction methods with non-adiabatic molecular dynamics to simulate photochemical mechanisms and extract excited-state lifetimes and quantum yields for organic chromophoric systems.
+          - Built pipelines in Python for statistical analysis of theoretical and experimental data.
+          - Wrote custom CUDA kernels for GPU-accelerated coupled-cluster singles and doubles (CCSD) implementation.
+          - Collaborated with multiple experimental research groups to integrate computational results with data from ultrafast spectroscopy.
+          - Co-managed hardware and software for a high-performance computing (HPC) cluster with 100+ nodes and 300+ GPUs.
+
+  - title: Education
+    type: experience
+    items:
+      - org: Stanford University, Stanford, CA
+        role: Ph.D. in Theoretical and Computational Chemistry
+        dates: June 2025
+      - org: CUNY City College, New York, NY
+        role: B.S. in Chemistry, Magna Cum Laude
+        dates: May 2019
+      - org: CUNY Queens College, Fresh Meadows, NY
+        role: B.A. in Economics
+        dates: May 2015
+
+  - title: Technical Skills
+    type: skills
+    items:
+      - label: Quantum Chemistry & Modeling
+        value: TeraChem, Q-Chem, ORCA, Psi4, OpenMolcas, BAGEL, e<super>T</super>, xTB, SHARC, AIMS, RDKit, VMD
+      - label: Programming & Data Analysis
+        value: Python (NumPy, SciPy, scikit-learn, torch), C/C++, CUDA, MATLAB, Bash
+      - label: Developer Tools & Infrastructure
+        value: Linux/Unix systems, HPC cluster administration & SLURM scheduling, Git
+      - label: AI & Software Development
+        value: LLM-assisted workflows, Agentic software development (Claude Code, Antigravity)
+
+  - title: Fellowships and Awards
+    type: dated_list
+    items:
+      - [Advanced Research Opportunity Program Fellowship, RWTH Aachen University, "2025"]
+      - [Honorable Mention, NSF Graduate Research Fellowship Program, "2020"]
+      - [EDGE Doctoral Fellowship, Stanford University, "2019"]
+      - [Jerome Karle Award for Physical Chemistry, CUNY City College, "2019"]
+
+  - title: Publications
+    type: publications
+    groups:
+      - heading: Published
+        items:
+          - "<b>Prediction of photodynamics of 200 nm excited cyclobutanone with linear response electronic structure and ab initio multiple spawning</b>, D. Hait*, <b>Dean Lahana</b>*, O. J. Fajen*, A. S. P. Paz, P. A. Unzueta, B. Rana, L. Lu, Y. Wang, E. F. Kjønstad, H. Koch, T. J. Martínez, <i>J. Chem. Phys.</i> 160, 244101 (2024)"
+          - "<b>Exploring Excited States in Virtual Reality with Ab Initio Interactive Molecular Dynamics</b>, Y. Wang, S. Seritan, <b>Dean Lahana</b>, J. E. Ford, A. Valentini, E. G. Hohenstein, T. J. Martínez, <i>J. Chem. Theory Comput.</i> 18 (6), 3308–3317 (2022)"
+          - "<b>The Non-Adiabatic Nanoreactor: Towards the Automated Discovery of Photochemistry</b>, E. Pieri, <b>Dean Lahana</b>, A. M. Chang, C. R. Aldaz, K. C. Thompson, T. J. Martínez, <i>Chem. Sci.</i> 12, 7294 (2021) (Featured on Cover)"
+          - "<b>Performance of Coupled-Cluster Singles and Doubles on Modern Stream Processing Architectures</b>, B. S. Fales, E. R. Curtis, K. G. Johnson, <b>Dean Lahana</b>, S. Seritan, Y. Wang, H. Weir, T. J. Martínez, E. G. Hohenstein, <i>J. Chem. Theory Comput.</i> 16, 4021–4028 (2020)"
+      - heading: Submitted
+        items:
+          - "<b>Tuning photochemical reactivity through wavelength-dependent excited-state dynamics</b>, D. Mishra*, A. LaForge*, J. P. F. Nunes*, <b>Dean Lahana</b>*, N. H. List, D. Hait, A. S. P. Paz, S. Bhattacharyya, K. Borne, E. Champenois, X. Cheng, R. Forbes, M. Hoffmann, E. Kukk, M. Lin, S. Pathak, X. Shen, A. Venkatachalam, M. Ware, J. Yang, D. Rolles, M. Centurion, T. J. A. Wolf, T. Martínez, N. Berrah, Submitted"
+      - heading: In Preparation
+        items:
+          - "<b>Informative Priors in Gradient-Enhanced Gaussian Process Regression in Molecular Geometry Optimization</b>, L. Weiler, M. Stöhr, <b>Dean Lahana</b>, T. J. Martínez, In preparation"
+          - "<b>Ultrafast X-ray Diffraction of Iodine Dissociation in CH<sub>2</sub>I<sub>2</sub></b>, S. B. Muvva, <b>Dean Lahana</b>, T. J. Martínez, M. Centurion, In preparation"
+          - "<b><i>n</i> → π* trapping in <i>o</i>-nitrophenol</b>, <b>Dean Lahana</b>, T. J. Martínez, In preparation"
+          - "<b>Substituent Effects on the Excited-State Dynamics of Benzotriazole Photostabilizers</b>, <b>Dean Lahana</b>, E. G. Hohenstein, T. J. Martínez, In preparation"
+
+  - title: Invited Talks
+    type: dated_list
+    items:
+      - [Virtual International Seminar on Theoretical Advancements (VISTA), "", September 2025]
+      - [CUNY City College Chemistry Department Seminar, "", November 2024]
+      - [University of North Carolina Chapel Hill Physical Chemistry Seminar, "", February 2024]
+
+  - title: Teaching Experience
+    type: experience
+    items:
+      - org: Stanford University
+        dates: 2019 – 2025
+        text: "Teaching Assistant for graduate & undergraduate courses: Quantum Mechanics (multiple quarters), Thermodynamics, and Statistical Mechanics (multiple quarters)."
+      - org: CUNY City College
+        dates: "2019"
+        text: Teaching Assistant for Analytical Chemistry.
+      - org: Columbia University — CCNY Nano Program
+        dates: 2018 – 2019
+        text: Laboratory Instructor & Research Mentor for nanoscience projects.
+      - org: Regeneron Science Talent Search
+        dates: "2018"
+        text: Assistant Research Mentor.
