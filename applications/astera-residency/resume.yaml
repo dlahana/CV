@@ -1,0 +1,119 @@
+# Tailored for the Astera Residency (computational vegan-cheese / casein project).
+# See job_description.md for the framing and the question-by-question mapping.
+name: Dean Lahana
+contact:
+- text: 347-468-6032
+- text: deanlahana@gmail.com
+  url: mailto:deanlahana@gmail.com
+- text: LinkedIn
+  url: https://www.linkedin.com/in/deanlahana
+- text: Google Scholar
+  url: https://scholar.google.com/citations?hl=en&user=KM1zUnIAAAAJ
+output_name: DeanLahana_Resume_Astera.pdf
+summary: Computational chemist (Ph.D., Stanford, Todd Martínez group, 2025) who builds end-to-end modeling pipelines for hard molecular problems — excited-state dynamics, automated reaction discovery, and machine-learned surrogates — and validates predictions against experiment. I want to bring atomistic and coarse-grained simulation to the caseins, the intrinsically disordered milk proteins behind cheese, and to design analogues (e.g. phosphomimetic variants) that could be produced recombinantly to make molecularly authentic, animal-free dairy. Long-standing commitment to sustainable, plant-based food systems.
+sections:
+- title: Experience
+  type: experience
+  items:
+  - org: Monarch Labs
+    location: Emeryville, CA
+    role: Lead Computational Chemist
+    dates: September 2026 – Present
+    bullets:
+    - Apply molecular modeling and docking to score interactions of small molecules with protein targets (insect olfactory receptors), and computational chemistry to screen active ingredients for photostability and binding within formulations.
+    - Built an end-to-end data pipeline — video capture, metadata handling, cloud decoding, computer-vision extraction, and downstream statistical analysis — relating test chemicals to measured biological response.
+    - Built an Android app to record, validate, and upload assay data, increasing experimental throughput by 1000%.
+  - org: RWTH Aachen University, Christoph Bannwarth Lab
+    location: Aachen, Germany
+    role: Advanced Research Opportunities Postdoctoral Fellow
+    dates: August 2025 – March 2026
+    bullets:
+    - Combined efficient <i>ab initio</i> and semi-empirical electronic structure with molecular dynamics and quasi-static rate theory to model the photochemistry of complex nitroaromatic systems.
+    - Coordinated a binational theory–experiment collaboration pairing ultrafast X-ray absorption spectroscopy with simulation.
+  - org: Stanford University, Todd Martínez Lab
+    location: Stanford, CA
+    role: Graduate Student & Research Assistant
+    dates: June 2019 – June 2025
+    bullets:
+    - Ran large ensembles of non-adiabatic molecular dynamics (ab initio multiple spawning, surface hopping) to extract excited-state lifetimes, quantum yields, and product branching ratios, validated against ultrafast spectroscopy and diffraction (<i>JACS</i> 2026, co-first author).
+    - Developed and implemented algorithms for molecular geometry optimization using second-order methods and Gaussian-process-regression machine-learned surrogates, reducing the cost of expensive electronic-structure evaluations.
+    - Contributed to the non-adiabatic nanoreactor, an automated screening loop for discovering photochemical reaction pathways (<i>Chem. Sci.</i> 2021, cover article).
+    - Built Python pipelines for automated simulation workflows and statistical analysis of theoretical and experimental data; wrote custom CUDA kernels for GPU-accelerated coupled-cluster (CCSD).
+    - Co-managed a 100+ node, 300+ GPU high-performance computing cluster (hardware and SLURM scheduling).
+- title: Independent Research
+  type: experience
+  items:
+  - org: Computational Design of Recombinant Casein for Animal-Free Dairy
+    location: Self-directed
+    role: Research proposal and screening strategy
+    dates: '2025'
+    bullets:
+    - Authored a research proposal targeting the material deficiencies of plant-based cheese via the casein micelle — the calcium-phosphate-crosslinked assembly of intrinsically disordered αS1/αS2/β/κ-caseins responsible for melt, stretch, and structure.
+    - Designed a computational-to-experimental screening loop (codon optimization, signal-peptide matching, and phosphomimetic point mutations under an evolutionary-algorithm search) to find casein analogues better suited to recombinant expression in <i>Pichia pastoris</i>. (Basis for the proposed Astera project.)
+- title: Education
+  type: experience
+  items:
+  - org: Stanford University, Stanford, CA
+    role: Ph.D. in Theoretical and Computational Chemistry
+    dates: June 2025
+  - org: CUNY City College, New York, NY
+    role: B.S. in Chemistry, Magna Cum Laude
+    dates: May 2019
+  - org: CUNY Queens College, Fresh Meadows, NY
+    role: B.A. in Economics
+    dates: May 2015
+- title: Technical Skills
+  type: skills
+  items:
+  - label: Simulation Methods
+    value: Molecular dynamics & non-adiabatic dynamics, enhanced sampling, free-energy &amp; rate theory, DFT/TD-DFT, coupled-cluster, multireference &amp; semi-empirical (xTB) electronic structure, QM/MM
+  - label: Modeling for Design
+    value: Gaussian-process &amp; ML surrogate models, automated screening / evolutionary search loops, docking &amp; molecular property prediction
+  - label: Software
+    value: TeraChem, ORCA, Q-Chem, Psi4, OpenMolcas, BAGEL, e<super>T</super>, xTB, SHARC, AIMS, RDKit, VMD
+  - label: Programming &amp; Infrastructure
+    value: Python (NumPy, SciPy, scikit-learn, PyTorch), C/C++, CUDA, Bash; Linux/HPC &amp; SLURM administration; Git; cloud data pipelines
+- title: Publications
+  type: publications
+  note: '* Equal contribution'
+  groups:
+  - heading: Published
+    items:
+    - <b>Tuning Photochemical Reactivity through Wavelength-Dependent Excited-State Dynamics</b>, D. Mishra*, A. C. LaForge*, J. P. F. Nunes*, <b>Dean Lahana</b>*, N. H. List, D. Hait, A. S. P. Paz, S. Bhattacharyya, K. Borne, E. G. Champenois, X. Cheng, R. Forbes, M. C. Hoffmann, E. Kukk, M.-F. Lin, S. Pathak, X. Shen, A. S. Venkatachalam, M. Ware, J. Yang, D. Rolles, M. Centurion, T. J. A. Wolf, T. J. Martínez, N. Berrah, <i>J. Am. Chem. Soc.</i> (2026), <a href="https://doi.org/10.1021/jacs.6c12074" color="#2A6EBB">doi:10.1021/jacs.6c12074</a>
+    - <b>Prediction of photodynamics of 200 nm excited cyclobutanone with linear response electronic structure and ab initio multiple spawning</b>, D. Hait*, <b>Dean Lahana</b>*, O. J. Fajen*, A. S. P. Paz, P. A. Unzueta, B. Rana, L. Lu, Y. Wang, E. F. Kjønstad, H. Koch, T. J. Martínez, <i>J. Chem. Phys.</i> 160, 244101 (2024)
+    - <b>Exploring Excited States in Virtual Reality with Ab Initio Interactive Molecular Dynamics</b>, Y. Wang, S. Seritan, <b>Dean Lahana</b>, J. E. Ford, A. Valentini, E. G. Hohenstein, T. J. Martínez, <i>J. Chem. Theory Comput.</i> 18 (6), 3308–3317 (2022)
+    - '<b>The Non-Adiabatic Nanoreactor: Towards the Automated Discovery of Photochemistry</b>, E. Pieri, <b>Dean Lahana</b>, A. M. Chang, C. R. Aldaz, K. C. Thompson, T. J. Martínez, <i>Chem. Sci.</i> 12, 7294 (2021) (Featured on Cover)'
+    - <b>Performance of Coupled-Cluster Singles and Doubles on Modern Stream Processing Architectures</b>, B. S. Fales, E. R. Curtis, K. G. Johnson, <b>Dean Lahana</b>, S. Seritan, Y. Wang, H. Weir, T. J. Martínez, E. G. Hohenstein, <i>J. Chem. Theory Comput.</i> 16, 4021–4028 (2020)
+  - heading: In Preparation
+    items:
+    - <b>Informative Priors in Gradient-Enhanced Gaussian Process Regression in Molecular Geometry Optimization</b>, L. Weiler, M. Stöhr, <b>Dean Lahana</b>, T. J. Martínez, In preparation
+    - <b>Ultrafast X-ray Diffraction of Iodine Dissociation in CH<sub>2</sub>I<sub>2</sub></b>, S. B. Muvva, <b>Dean Lahana</b>, T. J. Martínez, M. Centurion, In preparation
+    - <b><i>n</i> → π* trapping in <i>o</i>-nitrophenol</b>, <b>Dean Lahana</b>, T. J. Martínez, In preparation
+    - <b>Substituent Effects on the Excited-State Dynamics of Benzotriazole Photostabilizers</b>, <b>Dean Lahana</b>, E. G. Hohenstein, T. J. Martínez, In preparation
+- title: Fellowships and Awards
+  type: dated_list
+  items:
+  - - Advanced Research Opportunity Program Fellowship
+    - RWTH Aachen University
+    - '2025'
+  - - Honorable Mention
+    - NSF Graduate Research Fellowship Program
+    - '2020'
+  - - EDGE Doctoral Fellowship
+    - Stanford University
+    - '2019'
+  - - Jerome Karle Award for Physical Chemistry
+    - CUNY City College
+    - '2019'
+- title: Invited Talks
+  type: dated_list
+  items:
+  - - Virtual International Seminar on Theoretical Advancements (VISTA)
+    - ''
+    - September 2025
+  - - CUNY City College Chemistry Department Seminar
+    - ''
+    - November 2024
+  - - University of North Carolina Chapel Hill Physical Chemistry Seminar
+    - ''
+    - February 2024
