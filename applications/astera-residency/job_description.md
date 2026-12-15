@@ -25,7 +25,12 @@ Posting: https://jobs.ashbyhq.com/astera/da1f2782-4125-4161-ad86-ff87d8445802
 - Summary states the pivot explicitly (IDP caseins → phosphomimetic analogues →
   recombinant animal-free dairy) and the sustainability motivation (ethos).
 
-## Open items to finalize
-- Plant-based / food-systems credentials (Food Policy "Pathways", coursework, any
-  advocacy/volunteering) — not yet in the master resume; need details to add a
-  short credibility line for Q6 ethos.
+## Resolved
+- Plant-based / food-systems credentials added from DL_Resume.pdf: Food Policy
+  Pathways, iCARE GFST, Stanford Alternative Protein Project, EA × Cambridge
+  Alternative Protein Fundamentals. Now in both master and Astera resumes (new
+  "Alternative Protein and Food Policy" section) and in Q6.
+- Framing set to food-first (not a methods pitch); open-publishing stance leaned
+  open (Q10); infant-formula angle threaded through Q5/Q7/Q8.
+- All five published papers carry Crossref-verified DOIs; InteraChem title matches
+  the published version.
